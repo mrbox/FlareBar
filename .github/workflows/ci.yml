@@ -1,0 +1,165 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  SCHEME: FlareBar
+  PROJECT: FlareBar.xcodeproj
+  DESTINATION: "platform=macOS,arch=arm64"
+
+jobs:
+  # ─────────────────────────────────────────────
+  # Job 1: Lint & Format
+  # ─────────────────────────────────────────────
+  lint:
+    name: Lint & Format
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Cache Homebrew
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/Library/Caches/Homebrew
+            /opt/homebrew/Cellar/swiftlint
+            /opt/homebrew/Cellar/swift-format
+          key: homebrew-${{ runner.os }}-swiftlint-swiftformat
+
+      - name: Install tools
+        run: |
+          brew install swiftlint swift-format || brew upgrade swiftlint swift-format
+
+      - name: SwiftLint
+        run: swiftlint lint --strict --config .swiftlint.yml
+
+      - name: swift-format lint
+        run: |
+          swift-format lint \
+            --recursive \
+            --strict \
+            FlareBar/ FlareBarTests/ FlareBarUITests/
+
+  # ─────────────────────────────────────────────
+  # Job 2: Build & Test
+  # ─────────────────────────────────────────────
+  build-test:
+    name: Build & Test
+    runs-on: macos-15
+    needs: lint
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_16.app
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build
+        run: |
+          xcodebuild build \
+            -project "$PROJECT" \
+            -scheme "$SCHEME" \
+            -destination "$DESTINATION" \
+            -configuration Debug \
+            CODE_SIGN_IDENTITY="-" \
+            CODE_SIGNING_REQUIRED=NO \
+            | xcpretty || xcodebuild build \
+                -project "$PROJECT" \
+                -scheme "$SCHEME" \
+                -destination "$DESTINATION" \
+                -configuration Debug \
+                CODE_SIGN_IDENTITY="-" \
+                CODE_SIGNING_REQUIRED=NO
+
+      - name: Install xcpretty
+        run: gem install xcpretty --no-document 2>/dev/null || true
+
+      - name: Run unit tests
+        run: |
+          xcodebuild test \
+            -project "$PROJECT" \
+            -scheme "$SCHEME" \
+            -destination "$DESTINATION" \
+            -configuration Debug \
+            -only-testing:FlareBarTests \
+            CODE_SIGN_IDENTITY="-" \
+            CODE_SIGNING_REQUIRED=NO \
+            | xcpretty || xcodebuild test \
+                -project "$PROJECT" \
+                -scheme "$SCHEME" \
+                -destination "$DESTINATION" \
+                -configuration Debug \
+                -only-testing:FlareBarTests \
+                CODE_SIGN_IDENTITY="-" \
+                CODE_SIGNING_REQUIRED=NO
+
+  # ─────────────────────────────────────────────
+  # Job 3: Archive (Notarization dry-run)
+  # ─────────────────────────────────────────────
+  # Validates that a Release archive can be produced.
+  # Actual notarization requires Apple Developer credentials;
+  # enable by setting APPLE_DEVELOPER_ID_APP, APPLE_KEYCHAIN_PROFILE,
+  # and APPLE_TEAM_ID secrets in your repository settings.
+  archive:
+    name: Archive (Notarization dry-run)
+    runs-on: macos-15
+    needs: build-test
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_16.app
+
+      - name: Archive
+        run: |
+          xcodebuild archive \
+            -project "$PROJECT" \
+            -scheme "$SCHEME" \
+            -configuration Release \
+            -archivePath "$RUNNER_TEMP/FlareBar.xcarchive" \
+            CODE_SIGN_IDENTITY="-" \
+            CODE_SIGNING_REQUIRED=NO \
+            SKIP_INSTALL=NO
+
+      - name: Verify archive exists
+        run: |
+          if [ -d "$RUNNER_TEMP/FlareBar.xcarchive" ]; then
+            echo "✅ Archive created successfully"
+            ls -la "$RUNNER_TEMP/FlareBar.xcarchive/Products/"
+          else
+            echo "❌ Archive not found"
+            exit 1
+          fi
+
+      # Uncomment and configure the steps below for full notarization.
+      # Requires: APPLE_DEVELOPER_ID_APP, APPLE_KEYCHAIN_PROFILE secrets.
+      #
+      # - name: Export for distribution
+      #   run: |
+      #     xcodebuild -exportArchive \
+      #       -archivePath "$RUNNER_TEMP/FlareBar.xcarchive" \
+      #       -exportPath "$RUNNER_TEMP/FlareBar-export" \
+      #       -exportOptionsPlist ExportOptions.plist
+      #
+      # - name: Notarize
+      #   run: |
+      #     xcrun notarytool submit \
+      #       "$RUNNER_TEMP/FlareBar-export/FlareBar.dmg" \
+      #       --keychain-profile "$APPLE_KEYCHAIN_PROFILE" \
+      #       --wait

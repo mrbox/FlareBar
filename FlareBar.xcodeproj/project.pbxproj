@@ -1,0 +1,608 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00B06D56B8946AE89A69E26 /* FlareBarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7451C4C22C84FFA95F08219 /* FlareBarApp.swift */; };
+		6F8E06FC476642EA858A3B6C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB709D2733FC44A1851CBC1F /* AppDelegate.swift */; };
+		090556FC634F48219A738E43 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 970E68E5FACF48229BDF5EFB /* Assets.xcassets */; };
+		0833426175384006B32A739F /* FlareBarTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49B3E3A54277494BAE1A4BF7 /* FlareBarTests.swift */; };
+		737D4631F7044A098E7867C7 /* FlareBarUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C80FA4C9DAA4900957E4D62 /* FlareBarUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7A2831C32119466788189594 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E46A45F268414243AB253618 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 512B156C799D4365B63888FB;
+			remoteInfo = FlareBar;
+		};
+		5961EBB28A744C28A6DC382B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E46A45F268414243AB253618 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 512B156C799D4365B63888FB;
+			remoteInfo = FlareBar;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1D02F9F226F440878835DCAD /* FlareBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlareBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		871A6C7D29CD482F8CA32210 /* FlareBarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlareBarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		07333D684B7A4A0E91BDB192 /* FlareBarUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlareBarUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7451C4C22C84FFA95F08219 /* FlareBarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlareBarApp.swift; sourceTree = "<group>"; };
+		EB709D2733FC44A1851CBC1F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0DE2610F65DC452496B0733B /* FlareBar.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FlareBar.entitlements; sourceTree = "<group>"; };
+		970E68E5FACF48229BDF5EFB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1956F5886C8C4B3B80F3CDD4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		49B3E3A54277494BAE1A4BF7 /* FlareBarTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlareBarTests.swift; sourceTree = "<group>"; };
+		9C80FA4C9DAA4900957E4D62 /* FlareBarUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlareBarUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2BF8D6086D7D4C4E94F2EB63 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1434816084EF421FA1662FF7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00FB20F5645E4875B690677E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2A043A0A162C4B1A8B8EDF59 /* MainGroup */ = {
+			isa = PBXGroup;
+			children = (
+				B1D22EA4A50140DBA058C681 /* FlareBar */,
+				5C3558559869438A876A58F0 /* FlareBarTests */,
+				E154E1019B814920B345FC87 /* FlareBarUITests */,
+				57E309510C724C83AE30AA6C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		57E309510C724C83AE30AA6C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1D02F9F226F440878835DCAD /* FlareBar.app */,
+				871A6C7D29CD482F8CA32210 /* FlareBarTests.xctest */,
+				07333D684B7A4A0E91BDB192 /* FlareBarUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B1D22EA4A50140DBA058C681 /* FlareBar */ = {
+			isa = PBXGroup;
+			children = (
+				CB93B692BF4748E783CDD78A /* App */,
+				D8BF553BD947454E9B9F5A28 /* Resources */,
+				1956F5886C8C4B3B80F3CDD4 /* Info.plist */,
+			);
+			path = FlareBar;
+			sourceTree = "<group>";
+		};
+		CB93B692BF4748E783CDD78A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B7451C4C22C84FFA95F08219 /* FlareBarApp.swift */,
+				EB709D2733FC44A1851CBC1F /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D8BF553BD947454E9B9F5A28 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				970E68E5FACF48229BDF5EFB /* Assets.xcassets */,
+				0DE2610F65DC452496B0733B /* FlareBar.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5C3558559869438A876A58F0 /* FlareBarTests */ = {
+			isa = PBXGroup;
+			children = (
+				49B3E3A54277494BAE1A4BF7 /* FlareBarTests.swift */,
+			);
+			path = FlareBarTests;
+			sourceTree = "<group>";
+		};
+		E154E1019B814920B345FC87 /* FlareBarUITests */ = {
+			isa = PBXGroup;
+			children = (
+				9C80FA4C9DAA4900957E4D62 /* FlareBarUITests.swift */,
+			);
+			path = FlareBarUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		512B156C799D4365B63888FB /* FlareBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CCF42E13DBC24B2E928BF6F1 /* Build configuration list for PBXNativeTarget "FlareBar" */;
+			buildPhases = (
+				12E0C8DA9DC84712A99FCA00 /* Sources */,
+				2BF8D6086D7D4C4E94F2EB63 /* Frameworks */,
+				3894C3A526824DB988EB89B5 /* Resources */,
+				FB60FB1868EC43B3B8A01C6B /* SwiftLint */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FlareBar;
+			productName = FlareBar;
+			productReference = 1D02F9F226F440878835DCAD /* FlareBar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A99A099E75724CF4B36C815C /* FlareBarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CCC40F4A8FEF4A90A9DAE868 /* Build configuration list for PBXNativeTarget "FlareBarTests" */;
+			buildPhases = (
+				466BE3FAEDAD4D9ABF0AEE0A /* Sources */,
+				1434816084EF421FA1662FF7 /* Frameworks */,
+				2636D01765D94221ACFFEE8C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DC3C6AA5056C4E7CBDB33510 /* PBXTargetDependency */,
+			);
+			name = FlareBarTests;
+			productName = FlareBarTests;
+			productReference = 871A6C7D29CD482F8CA32210 /* FlareBarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FBB6371550A84B3BBDF9A889 /* FlareBarUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44AB1E166D9C4046B49FF816 /* Build configuration list for PBXNativeTarget "FlareBarUITests" */;
+			buildPhases = (
+				E898DF51CDAC44EFAE2CE865 /* Sources */,
+				00FB20F5645E4875B690677E /* Frameworks */,
+				1E914E01BB69427BB841A9C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				39E5460B280F48F79170D98D /* PBXTargetDependency */,
+			);
+			name = FlareBarUITests;
+			productName = FlareBarUITests;
+			productReference = 07333D684B7A4A0E91BDB192 /* FlareBarUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E46A45F268414243AB253618 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					512B156C799D4365B63888FB = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A99A099E75724CF4B36C815C = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 512B156C799D4365B63888FB;
+					};
+					FBB6371550A84B3BBDF9A889 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 512B156C799D4365B63888FB;
+					};
+				};
+			};
+			buildConfigurationList = 04B851A96E46411F845B367F /* Build configuration list for PBXProject "FlareBar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2A043A0A162C4B1A8B8EDF59;
+			productRefGroup = 57E309510C724C83AE30AA6C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				512B156C799D4365B63888FB /* FlareBar */,
+				A99A099E75724CF4B36C815C /* FlareBarTests */,
+				FBB6371550A84B3BBDF9A889 /* FlareBarUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3894C3A526824DB988EB89B5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				090556FC634F48219A738E43 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2636D01765D94221ACFFEE8C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1E914E01BB69427BB841A9C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		FB60FB1868EC43B3B8A01C6B /* SwiftLint */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = SwiftLint;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if which swiftlint > /dev/null; then\n  swiftlint lint --config \"${SRCROOT}/.swiftlint.yml\"\nelse\n  echo \"warning: SwiftLint not installed — run: brew install swiftlint\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		12E0C8DA9DC84712A99FCA00 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00B06D56B8946AE89A69E26 /* FlareBarApp.swift in Sources */,
+				6F8E06FC476642EA858A3B6C /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		466BE3FAEDAD4D9ABF0AEE0A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0833426175384006B32A739F /* FlareBarTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E898DF51CDAC44EFAE2CE865 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				737D4631F7044A098E7867C7 /* FlareBarUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DC3C6AA5056C4E7CBDB33510 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 512B156C799D4365B63888FB /* FlareBar */;
+			targetProxy = 7A2831C32119466788189594 /* PBXContainerItemProxy */;
+		};
+		39E5460B280F48F79170D98D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 512B156C799D4365B63888FB /* FlareBar */;
+			targetProxy = 5961EBB28A744C28A6DC382B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		017C127E95DB4E34B818E5C5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		27A064EF05034CF890A89D27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9241E294744C420FAED451A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FlareBar/Resources/FlareBar.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = FlareBar/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flarebar.FlareBar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2BF239ACC9E343D188950F32 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FlareBar/Resources/FlareBar.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = FlareBar/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flarebar.FlareBar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		95E68D0005E941EA90DB3B0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flarebar.FlareBarTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FlareBar.app/Contents/MacOS/FlareBar";
+			};
+			name = Debug;
+		};
+		BF130422109948CE9B7DF705 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flarebar.FlareBarTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FlareBar.app/Contents/MacOS/FlareBar";
+			};
+			name = Release;
+		};
+		38C047A91C0849EC9AD05058 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flarebar.FlareBarUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = FlareBar;
+			};
+			name = Debug;
+		};
+		2E1B8A3C7FCD434EBC0C2543 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flarebar.FlareBarUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = FlareBar;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04B851A96E46411F845B367F /* Build configuration list for PBXProject "FlareBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				017C127E95DB4E34B818E5C5 /* Debug */,
+				27A064EF05034CF890A89D27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CCF42E13DBC24B2E928BF6F1 /* Build configuration list for PBXNativeTarget "FlareBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9241E294744C420FAED451A2 /* Debug */,
+				2BF239ACC9E343D188950F32 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CCC40F4A8FEF4A90A9DAE868 /* Build configuration list for PBXNativeTarget "FlareBarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				95E68D0005E941EA90DB3B0E /* Debug */,
+				BF130422109948CE9B7DF705 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		44AB1E166D9C4046B49FF816 /* Build configuration list for PBXNativeTarget "FlareBarUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38C047A91C0849EC9AD05058 /* Debug */,
+				2E1B8A3C7FCD434EBC0C2543 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = E46A45F268414243AB253618 /* Project object */;
+}

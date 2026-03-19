@@ -1,0 +1,27 @@
+// FlareBar shared build configuration
+// Applied at project level; target-level configs inherit from this file.
+// Override signing locally via project.xcconfig.local (git-ignored).
+
+// Deployment target — do not lower without a CHANGELOG.md deprecation notice
+MACOSX_DEPLOYMENT_TARGET = 14.0
+
+// Universal Binary (arm64 = Apple Silicon, x86_64 = Intel)
+ARCHS = arm64 x86_64
+ONLY_ACTIVE_ARCH = NO
+
+// Swift
+SWIFT_VERSION = 5.10
+
+// Quality: treat all warnings as errors (keeps CI red on new issues)
+SWIFT_TREAT_WARNINGS_AS_ERRORS = YES
+GCC_TREAT_WARNINGS_AS_ERRORS = YES
+
+// App identity
+PRODUCT_BUNDLE_IDENTIFIER_PREFIX = com.flarebar
+
+// Code signing — ad-hoc locally; CI overrides with real identity + provisioning
+CODE_SIGN_IDENTITY = -
+CODE_SIGN_STYLE = Manual
+
+// Sandbox — required by constitution, must stay enabled
+ENABLE_APP_SANDBOX = YES
