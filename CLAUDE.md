@@ -115,3 +115,10 @@ Before adding any entitlement to `FlareBar/Resources/FlareBar.entitlements`:
   so the app looks correct in both light and dark menu bar appearances.
 - **Xcode warnings**: The build is configured to fail on any warning. Fix warnings
   immediately — do not suppress them with `// swiftlint:disable`.
+
+## Active Technologies
+- Swift 5.0 (Xcode 16, macOS 14.0+ deployment target) + SwiftUI, AppKit, Security framework, Observation framework (all system) (001-cloudflare-pages-monitor)
+- Keychain (API token, account ID), UserDefaults (tracked project names), in-memory (deployment data) (001-cloudflare-pages-monitor)
+
+## Recent Changes
+- 001-cloudflare-pages-monitor: Added Swift 5.0 (Xcode 16, macOS 14.0+ deployment target) + SwiftUI, AppKit, Security framework, Observation framework (all system)
